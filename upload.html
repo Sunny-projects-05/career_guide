@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Upload Marksheet</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="career.css" />
+  </head>
+  <body class="bg-light">
+    <div class="container py-5">
+      <h1 class="mb-4 text-center">Let's Get Your Academic Results</h1>
+
+      <form>
+        <div class="mb-3">
+          <label for="tenthMarksheet" class="form-label"
+            ><strong>Upload 10th Marksheet</strong></label
+          >
+          <input
+            class="form-control"
+            type="file"
+            id="tenthMarksheet"
+            accept=".pdf,.jpg,.png"
+          />
+        </div>
+
+        <div class="mb-3">
+          <label for="twelfthMarksheet" class="form-label"
+            ><strong>Upload 12th Marksheet</strong></label
+          >
+          <input
+            class="form-control"
+            type="file"
+            id="twelfthMarksheet"
+            accept=".pdf,.jpg,.png"
+          />
+        </div>
+
+        <button type="submit" class="btn btn-success submit">Submit</button>
+      </form>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
